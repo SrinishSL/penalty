@@ -1,0 +1,12 @@
+replay same room
+change the white dot to arrow
+goalkeeper proper save
+bot cant pass us well(bot level)
+bot sprint
+goal key percentage(percentage of on target goals save)
+special moves(stiker-shot power, mid-dribbling) 
+tackle only for mid and def
+ground size increase
+Rare abilities unlocked( knuckle ball 1 in 20 - 100% goal, ultra_dribble - go through 4 players )
+DRIBBLING COOLDOWN 
+sprint+dribble(more stamina cost)
